@@ -114,7 +114,7 @@ export const Carousel = () => {
                         </Swiper>
                     </div>
                     <div className='h-full'>
-                        <Image src={ProfilePic} className='lg:w-[600px] lg:absolute lg:bottom-0 translate-y-12 lg:right-0' alt='QC electrical Owner Profile' />
+                        <Image src={ProfilePic} className='lg:w-[580px] lg:absolute lg:bottom-0 translate-y-12 lg:translate-y-2 lg:right-0' alt='QC electrical Owner Profile' />
                     </div>
                 </div>
                 <div className='lg:-mt-24 mt-8 sticky z-4 bg-white shadow-xl rounded-2xl'>

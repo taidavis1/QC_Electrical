@@ -58,7 +58,7 @@ export const Navbar = () => {
         },
         {
             name: "Resources",
-            link: "/resources/",
+            link: "/#resources",
         },
     ];
 
@@ -81,7 +81,7 @@ export const Navbar = () => {
                 </div>
                 <div className=' flex items-center space-x-3'>
                     <CiLocationOn className=' w-8 h-8' />
-                    <Link href="https://maps.app.goo.gl/5T8gkAPGspHrH2YG6" className='text-base tracking-wider font-bold'>
+                    <Link href="" className='text-base tracking-wider font-bold'>
                         San Jose | Bay Area Electrician
                     </Link>
                 </div>

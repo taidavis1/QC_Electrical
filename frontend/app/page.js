@@ -41,7 +41,7 @@ export default function page() {
 	];
 
 	const imgData = Array.from({
-		length: 4,
+		length: 10,
 	}, (_, index) => {
         return `/section3Pic/${index + 1}.png`
 	});
@@ -58,7 +58,14 @@ export default function page() {
 
 			<Carousel />
 
-			<section className=' bg-[#F8FAFC]'>
+			<motion.section
+				initial={{ opacity: 0, x: -100 }}
+				whileInView={{ opacity: 1, x: 0 }}
+				transition={{ duration: 0.8, type: "spring", stiffness: 100}}
+				viewport={{amount: 0.3}}
+				id="about" 
+				className=' bg-[#F8FAFC]'
+			>
 				<div className='pb-12 lg:pb-24 px-2 pt-14 lg:pt-34 lg:px-0 mx-auto max-w-7xl'>
 					<div className=' flex lg:flex-row flex-col gap-8 lg:gap-12 items-center'>
 						<div className='lg:w-4/5 space-y-6'>
@@ -90,9 +97,15 @@ export default function page() {
 						</div>
 					</div>
 				</div>
-			</section>
+			</motion.section>
 
-			<section className='bg-white'>
+			<motion.section 
+				initial={{ opacity: 0, x: 100 }}
+				whileInView={{ opacity: 1, x: 0 }}
+				transition={{ duration: 0.8, type: "tween", stiffness: 100}}
+				id="services" 
+				className='bg-white'
+			>
 				<div className='pb-8 lg:pb-12 px-2 pt-12 lg:pt-24 lg:px-0 mx-auto max-w-7xl'>
 					<div className=' space-y-4 flex flex-col items-center justify-center'>
 						<div className=' font-header lg:-translate-x-4 space-x-2 tracking-wide text-3xl lg:text-4xl flex items-center flex-wrap'>
@@ -135,7 +148,7 @@ export default function page() {
 						</Link>
 					</div>
 				</div>
-			</section>
+			</motion.section>
 
 			<section className='bg-[#F3FBF7] relative'>
 				<svg  
@@ -189,7 +202,12 @@ export default function page() {
 				</div>
 			</section>
 
-			<section className='bg-white'>
+			<motion.section 
+				id="resources" className='bg-white'
+				initial={{ opacity: 0}}
+				whileInView={{ opacity: 1 }}
+				transition={{ duration: 0.8}}
+			>
 				<div className='pb-12 lg:pb-12 px-2 pt-14 lg:pt-28 lg:px-0 mx-auto max-w-7xl'>
 					<div className=' space-y-8 lg:space-y-4 flex flex-col items-center justify-center'>
 						<div className=' font-header lg:-translate-x-4 space-x-2 tracking-wide text-3xl lg:text-4xl flex items-center flex-wrap'>
@@ -255,7 +273,7 @@ export default function page() {
 						</div>
 					</div>
 				</div>
-			</section>
+			</motion.section>
 		</div>
 	);
 };

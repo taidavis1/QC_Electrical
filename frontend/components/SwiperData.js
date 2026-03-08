@@ -77,7 +77,7 @@ export const SwiperData = ({name , SectionData}) => {
                                     <div 
                                         onClick={open} 
                                         ref={ref} 
-                                        className='img-test2 absolute top-0 w-full h-full'
+                                        className='absolute top-0 w-full h-full'
                                     />
                                 </div>
                             )}

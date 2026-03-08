@@ -80,8 +80,8 @@ export default function Footer() {
                             <div className='flex lg:text-base text-sm flex-col'>
                                 <span className=' text-white mb-4'>Monday - Friday</span>
                                 <span className=' text-white mb-4'>8:00AM - 5:00PM</span>
-                                <Link target='_blank' rel='noreferrer' href={"/sitemaps.xml"} className=' text-white mb-4'>
-                                    Sitemaps
+                                <Link target='_blank' rel='noreferrer' href={"/sitemap.xml"} className=' text-white mb-4'>
+                                    Sitemap
                                 </Link>
                                 <Link href={"/#resources"} className=' text-white mb-4'>
                                     FAQ
