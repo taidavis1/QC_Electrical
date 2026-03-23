@@ -34,7 +34,7 @@ export default function page() {
 	];
 
 	const SectionWhyData = [
-		{name: "Licensed & Code-Compliant", desc: "All work is completed to California electrical code standards for safe and reliable performance."},
+		{name: "Safety & Code-Compliant", desc: "All work is completed to California electrical code standards for safe and reliable performance."},
 		{name: "25+ Years of Hands-On Industry Experience", desc: "Decades of real-world electrical troubleshooting, panel work, and system installations in San Jose."},
 		{name: "Clean, Organized & Professional Workmanship", desc: "Neat wiring, labeled panels, and structured installations for long-term reliability."},
 		{name: "Honest Communication & Transparent Recommendations", desc: "Clear explanations and straightforward service without unnecessary upselling."},

@@ -4,10 +4,6 @@ export const faqData = [
         answer: "Yes. QC Electrical is based in San Jose, CA and provides residential, commercial, and industrial electrical services throughout San Jose and surrounding South Bay cities within a 30-mile radius."
     },
     {
-        question: "Are you a licensed electrician in California?",
-        answer: "Yes. QC Electrical performs all work according to California electrical code standards. Licensing information is available upon request for applicable projects."
-    },
-    {
         question: "What types of electrical services do you offer?",
         answer: "We provide electrical troubleshooting, panel upgrades, lighting installation, EV charger installation, motors and control systems, maintenance services, and project-based electrical work in San Jose."
     },

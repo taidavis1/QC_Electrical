@@ -52,7 +52,7 @@ export const Carousel = () => {
 
     const tagData = [
         {name: "25+ Years Local Experience", img: TagIcon1},
-        {name: "Fully Licensed & Insured", img: TagIcon2},
+        {name: "Code-Compliant & Safety-Focused", img: TagIcon2},
         {name: "Residential & Commercial Specialists", img: TagIcon4},
     ]
 

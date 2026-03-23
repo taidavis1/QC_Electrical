@@ -73,14 +73,6 @@ const jsonLD = {
                 },
                 {
                     "@type": "Question",
-                    "name": "Are you a licensed electrician in California?",
-                    "acceptedAnswer": {
-                        "@type": "Answer",
-                        "text": "Yes. QC Electrical performs all work according to California electrical code standards to ensure safe and reliable electrical systems."
-                    }
-                },
-                {
-                    "@type": "Question",
                     "name": "Do you install EV chargers in San Jose?",
                     "acceptedAnswer": {
                         "@type": "Answer",
