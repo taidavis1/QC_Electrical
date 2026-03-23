@@ -3,8 +3,9 @@ import "./globals.css";
 import { StoreProvider } from "@/redux/StoreProvider";
 import { Navbar } from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import Script from "next/script";
 import jsonLD from "@/components/jsonLD";
+
+import { GoogleAnalytics } from '@next/third-parties/google';
 
 const headerFont = Sora({
 	subsets: ["latin"],
@@ -125,6 +126,7 @@ export default function RootLayout({ children }) {
 					</main>
 				</StoreProvider>
 			</body>
+			<GoogleAnalytics gaId="G-SM8FB09XZ5" />
 		</html>
 	);
 };
